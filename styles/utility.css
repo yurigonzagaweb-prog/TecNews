@@ -16,11 +16,12 @@
 }
 
 .text-2xl {
-    font: var(--h1);
+    font:  var(--h1);
 }
 
 .text-lx {
     font: var(--h2);
+    
 }
 
 .text-lg {

@@ -1,8 +1,7 @@
-
-
-
-
 #feature {
+
+    grid-area: feature;
+
     img {
         height: 100%;
         object-fit: cover;
@@ -50,6 +49,9 @@
 
 #weekly {
 
+    grid-area: weekly;
+
+
     &>div {
         grid-template-columns: repeat(4, 292px);
     }
@@ -79,16 +81,18 @@
 
 
 #ai {
-    margin-top: 80px;
+
+    grid-area: ai;
     
-    header {
-        margin-bottom: 24px;
-    }
     
-    article div img {
+    img {
         width: 176px;
-        height: 176px;
+        aspect-ratio: 1/1;
         object-fit: cover;
+    }
+
+    h3 {
+        margin-block: 8px 4px;
     }
 
     p {
@@ -99,3 +103,33 @@
 
 
 }
+
+aside {
+    grid-area: aside;
+    
+}
+
+
+
+
+#more {
+
+    
+
+    h3 {
+        margin-top: 8px;
+    } 
+    
+
+    img {
+        width: 72px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+    }
+}
+
+
+
+
+
+

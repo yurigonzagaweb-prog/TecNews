@@ -1,30 +1,4 @@
-section header {
-    border-top: 1px solid var(--stroke-color);
-    padding-block: 12px 24px;
-    
 
-    a {
-        justify-self: end;
-        align-items: center;
-        gap: 8px;
-        
-        span {
-            background-image: url(../assets/icons/ArrowRight.svg);
-            background-repeat: no-repeat;
-            background-position: center;
-            width: 16px;
-            height: 16px;
-        }   
-
-        &:hover span {
-            background-image: url(../assets/icons/ArrowRight-hover.svg);
-           
-        }
-
-    }
-
-
-}
 
 
 
@@ -104,4 +78,24 @@ section header {
 
 
 
+#ai {
+    margin-top: 80px;
+    
+    header {
+        margin-bottom: 24px;
+    }
+    
+    article div img {
+        width: 176px;
+        height: 176px;
+        object-fit: cover;
+    }
 
+    p {
+        color: var(--text-color-secondary);
+
+    }
+    
+
+
+}

@@ -35,3 +35,25 @@
 .text-sm {
     font: var(--text-sm);
 }
+
+.container {
+    max-width: 1280px;
+    padding-inline: 2rem;
+    margin-inline: auto;
+}
+
+.desktop-only {
+    display: initial;
+}
+
+@media (width < 80em) {
+    .desktop-only {
+        display: none;
+    }
+
+    .container {
+        max-width: 360px;
+        padding-inline: 1rem;
+       
+    }
+}

@@ -60,3 +60,75 @@ section header {
 
 
 }
+
+
+@media (width < 80em) {
+
+    #primary {
+        
+        padding-block: 24px;
+
+        div {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        div:nth-child(2) {
+            margin-inline: auto;
+
+        }
+
+        div:nth-child(3) {
+            justify-self:  end;
+
+        }
+    }
+
+
+
+    #secundary {
+        
+        gap: 2rem;
+        grid-auto-columns: max-content;
+        overflow-x: auto;
+        justify-content: left;
+        padding-block: 14px;
+        border: 1px solid var(--stroke-color);
+        border-inline: none;
+        max-width: auto;
+        
+        
+    }
+
+
+    section header {
+        border-top: 1px solid var(--stroke-color);
+        padding-block: 12px 24px;
+        
+
+        a {
+            white-space: nowrap;
+            justify-self: end;
+            align-items: center;
+            gap: 8px;
+            
+            span {
+                background-image: url(../assets/icons/ArrowRight.svg);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 16px;
+                height: 16px;
+            }   
+
+            &:hover span {
+                background-image: url(../assets/icons/ArrowRight-hover.svg);
+            
+            }
+
+        }
+
+
+    }
+
+}

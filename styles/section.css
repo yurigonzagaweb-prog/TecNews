@@ -159,11 +159,18 @@ aside {
 
         .card {
 
-            margin-right: 5px;
+            margin-right: 7px;
             margin-bottom: 1rem;
             border-radius: .875rem;
             position: relative;
             overflow: hidden;
+
+            & h2 {
+                display: -webkit-box;
+                -webkit-box-orient: vertical;
+                -webkit-line-clamp: 3;
+                overflow: hidden;
+            }
             
 
             &::before {
@@ -193,6 +200,7 @@ aside {
                 
                 h2 {
                 margin-top: .5rem;
+                
 
                     
                 }

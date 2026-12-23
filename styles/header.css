@@ -92,6 +92,7 @@ section header {
         gap: 2rem;
         grid-auto-columns: max-content;
         overflow-x: auto;
+        scrollbar-width: none;
         justify-content: left;
         padding-block: 14px;
         border: 1px solid var(--stroke-color);

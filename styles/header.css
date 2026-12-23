@@ -104,11 +104,11 @@ section header {
 
     section header {
         border-top: 1px solid var(--stroke-color);
-        padding-block: 12px 24px;
+        padding-block: auto;
         
 
         a {
-            white-space: nowrap;
+            
             justify-self: end;
             align-items: center;
             gap: 8px;

@@ -37,8 +37,10 @@ section header {
     border-top: 1px solid var(--stroke-color);
     padding-block: 12px 24px;
     
+    
 
     a {
+
         justify-self: end;
         align-items: center;
         gap: 8px;
@@ -93,7 +95,7 @@ section header {
         grid-auto-columns: max-content;
         overflow-x: auto;
         scrollbar-width: none;
-        justify-content: left;
+        
         padding-block: 14px;
         border: 1px solid var(--stroke-color);
         border-inline: none;
@@ -104,11 +106,19 @@ section header {
 
 
     section header {
+        
+
+        
+
         border-top: 1px solid var(--stroke-color);
-        padding-block: auto;
+        padding-block: 12px 24px;
+       
+      
         
 
         a {
+
+            
             
             justify-self: end;
             align-items: center;
@@ -131,5 +141,7 @@ section header {
 
 
     }
+
+    
 
 }

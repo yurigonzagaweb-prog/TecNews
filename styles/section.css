@@ -131,17 +131,18 @@ aside {
 @media (width < 80em) {
     #feature {
 
+        grid-area: feature;
+        
         display: block;
+        
 
         & > div {
             display: block;
-          
+            
 
                 
         }
         
-        
-        grid-area: feature;
 
         img {
             
@@ -211,7 +212,7 @@ aside {
     }
 
     #weekly {
-
+        
         grid-area: weekly;
 
 
@@ -220,11 +221,12 @@ aside {
         }
 
         img {
-            width: 328px;
+            width: 20.5rem;
+            
         }
 
         figure {
-        position: relative;  
+            position: relative;  
             
             .content-tag {
                 position: absolute;
@@ -246,49 +248,90 @@ aside {
 
     #ai {
 
-        grid-area: ai;
-        
-        
-        img {
-            width: 176px;
-            aspect-ratio: 1/1;
-            object-fit: cover;
-        }
+        & > header {
+            grid-template-columns: minmax(0, 1fr) auto;
+            grid-auto-flow: initial;
+            align-items: center;
+            font-size: .875rem;
 
-        h3 {
-            margin-block: 8px 4px;
-        }
+            h3, a {
+                white-space: nowrap;
 
-        p {
-            color: var(--text-color-secondary);
-
+            }
         }
         
+        article {
+            margin-bottom: 2rem;
+            grid-auto-flow: initial;
+            grid-template-columns: 80px minmax(0, 1fr);
+            gap: 1rem;
 
+            & > div:first-child {
+                grid-column: 2;
+                min-width: 0;
+            }
+
+            & > div:last-child {
+                grid-column: 1;
+                grid-row: 1;
+            }
+
+            & img {
+                display: block;
+                width: 80px;
+                object-fit: cover;
+            }
+
+            & h3, p {
+                display: -webkit-box;
+                overflow: hidden;
+                -webkit-box-orient: vertical;
+            }
+
+            & h3 {
+                -webkit-line-clamp: 2;
+            }
+
+            & p {
+                -webkit-line-clamp: 4;
+            }
+
+        }
+
+        
 
     }
 
-    aside {
-        grid-area: aside;
-        
-    }
+  
 
-
-
+   
 
     #more {
 
-        
+        & > header {
+            margin-top: 2rem;
 
-        h3 {
-            margin-top: 8px;
-        } 
+        }
+
+       
+        article {
+           & h3 {
+                display: -webkit-box;
+                overflow: hidden;
+                -webkit-box-orient: vertical;
+                -webkit-line-clamp: 2;
+            
+            } 
+
+            
+        }
         
 
         img {
             width: 72px;
             aspect-ratio: 1/1;
             object-fit: cover;
+            
         }
     }
 
